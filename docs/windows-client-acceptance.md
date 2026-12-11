@@ -1,5 +1,21 @@
 # Windows client acceptance
 
+## Windows 0.7.14 · December 11, 2026
+
+[Signed build](https://github.com/reville/lighttable-digital-darkroom/actions/runs/48808319917)
+from `530fe96cf2bb96bc64d44ae2f1c8643f30f07c0b`. The installer SHA-256 is
+`663a06ffc8936394c8d2d26bcb0c5125050302d8590624e6736d59be50f64637`.
+The [Windows client tests](https://github.com/reville/lighttable-digital-darkroom/actions/runs/48818349889)
+passed offline as a standard user on Windows 10 build 19045 without WebView2
+and Windows 11 build 26200 with WebView2. Both exported a 16-bit TIFF and
+retained the edit and rating after restart. The first Windows 10 VM timed out.
+A fresh VM passed with the same installer.
+
+The VM fixture does not reproduce the original D800 NEF on a GTX 1650.
+The separate worker-exit test used a synthetic 7360 × 4912 input on macOS.
+
+## Windows 0.7.10 archive
+
 Verified September 18, 2026 for LightTable 0.7.10. Windows support remains experimental; this document records the exact release evidence and its limits.
 
 ## Exact release and artifacts
