@@ -114,77 +114,77 @@
       "artifacts": [
         {
           "bytes": 784,
-          "name": "LightTable-0.7.11-windows-x64-SHA256SUMS",
-          "sha256": "d10d151d126dadd3bca4b3e22af6d2e0062474f1e0736fe8df92589b862c886c",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-SHA256SUMS"
+          "name": "LightTable-0.7.14-windows-x64-SHA256SUMS",
+          "sha256": "a11828feced840c84644ff3e7909722766edf56f36d9f1911ccd6cedd1a2bcf1",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-SHA256SUMS"
         },
         {
-          "bytes": 2287,
-          "name": "LightTable-0.7.11-windows-x64-installers.tar.gz",
-          "sha256": "7901883f60473e522477d3af616ed222c5319a91ccc908a6530caee0a25382e0",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-installers.tar.gz"
+          "bytes": 2276,
+          "name": "LightTable-0.7.14-windows-x64-installers.tar.gz",
+          "sha256": "2e75871f1cadc869dc2db0c7a779f6da976446da74d023f097238520ba459a8d",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-installers.tar.gz"
         },
         {
-          "bytes": 524430920,
-          "name": "LightTable-0.7.11-windows-x64-setup.exe",
-          "sha256": "ba05eb9f5c9ec2a4c359a330618ef15c6e47fc5f1885c1026d74a465b58f2d88",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-setup.exe"
+          "bytes": 524396880,
+          "name": "LightTable-0.7.14-windows-x64-setup.exe",
+          "sha256": "663a06ffc8936394c8d2d26bcb0c5125050302d8590624e6736d59be50f64637",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-setup.exe"
         },
         {
           "bytes": 1808,
-          "name": "LightTable-0.7.11-windows-x64-store-candidate-receipt.json",
-          "sha256": "19e65ddc8a04c78c43705e3e51a8d5737fcccf27878e44f84128c397412f8a68",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-store-candidate-receipt.json"
+          "name": "LightTable-0.7.14-windows-x64-store-candidate-receipt.json",
+          "sha256": "d91d5ec024865d6513e1b22f96583e02db579a78105d6e8ee92ff8eecfb10bd5",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-store-candidate-receipt.json"
         },
         {
           "bytes": 2889,
-          "name": "LightTable-0.7.11-windows-x64-windows-signatures.json",
-          "sha256": "04fbe793fc70154554ca8accabec85f602df3d0d62f0fe47af0a8c49bcacef36",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-windows-signatures.json"
+          "name": "LightTable-0.7.14-windows-x64-windows-signatures.json",
+          "sha256": "3d741a0772e6f95c5e1f534e26bec4509a907270060554f5b897cad3dc5d6bfa",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-windows-signatures.json"
         },
         {
-          "bytes": 135532,
-          "name": "LightTable-0.7.11-windows-x64-windows-store-pe-signatures.json",
-          "sha256": "324bf61549fa02f5c1e17ccc8ce1729194c990c79e82bc797db069868c9b6ac2",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64-windows-store-pe-signatures.json"
+          "bytes": 135538,
+          "name": "LightTable-0.7.14-windows-x64-windows-store-pe-signatures.json",
+          "sha256": "e852a7f668202a8370d48e6bbedd0d6d5e8b2d7e5949ae93eb2ab28cc794c2f3",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64-windows-store-pe-signatures.json"
         },
         {
-          "bytes": 394408391,
-          "name": "LightTable-0.7.11-windows-x64.zip",
-          "sha256": "03f7dbf3695f2d152160106048bd6544c43d2a02127a87f2e9b64d614003491a",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/LightTable-0.7.11-windows-x64.zip"
+          "bytes": 394415421,
+          "name": "LightTable-0.7.14-windows-x64.zip",
+          "sha256": "8a9b7662bccfb52706cc41c6672d579398e4f8f29a7cb3ff9648621acbac814c",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/LightTable-0.7.14-windows-x64.zip"
         },
         {
           "bytes": 861,
           "name": "appcast-windows-x64.xml",
-          "sha256": "0bce70d08bdd5c84d2644f8bbf9a154beaf2f18fb30b523c65415c48d96c828b",
-          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.11/appcast-windows-x64.xml"
+          "sha256": "819632f4985776ad069944dac4b54703d2d6b78fd8353b29f00b28f93496a31d",
+          "url": "https://github.com/reville/lighttable-digital-darkroom/releases/download/v0.7.14/appcast-windows-x64.xml"
         }
       ],
-      "build_run_id": "36325797149",
-      "build_workflow_revision": "6f8414395f981030fe524fe1edb59eb3c0442869",
+      "build_run_id": "48808319917",
+      "build_workflow_revision": "530fe96cf2bb96bc64d44ae2f1c8643f30f07c0b",
       "channel": "stable",
       "gates": [],
       "minimum_os": "Windows 10/11 x64",
-      "native_run_id": "36328672150",
-      "published_at": "2026-09-27T15:23:51Z",
+      "native_run_id": "48818349889",
+      "published_at": "2026-12-11T17:12:03Z",
       "signing": "authenticode",
-      "source_revision": "6f8414395f981030fe524fe1edb59eb3c0442869",
+      "source_revision": "530fe96cf2bb96bc64d44ae2f1c8643f30f07c0b",
       "state": "published",
-      "tag": "v0.7.11",
+      "tag": "v0.7.14",
       "update_owner": "app",
       "validation": {
         "receipts": [
-          "https://github.com/reville/lighttable-digital-darkroom/actions/runs/36325797149",
-          "https://github.com/reville/lighttable-digital-darkroom/actions/runs/36328672150"
+          "https://github.com/reville/lighttable-digital-darkroom/actions/runs/48808319917",
+          "https://github.com/reville/lighttable-digital-darkroom/actions/runs/48818349889"
         ],
         "status": "passed"
       },
-      "version": "0.7.11"
+      "version": "0.7.14"
     }
   },
   "repository": "reville/lighttable-digital-darkroom",
   "schema_version": 1,
-  "source_revision": "ff1e6587ee792d581547be18bc16ecae124e9c1b",
-  "version": "0.7.13"
+  "source_revision": "530fe96cf2bb96bc64d44ae2f1c8643f30f07c0b",
+  "version": "0.7.14"
 }
