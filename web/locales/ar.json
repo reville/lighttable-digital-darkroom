@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "ar",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "افحص الصور المرفوضة. تحقق من إعدادات الملفات المزدوجة ووسّع أي مكدسات إذا كنت تتوقع تضمين العناصر الأخرى فيها.",
     "Interface": "الواجهة",
     "Interface and behavior": "الواجهة والسلوك",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "تتحكم الواجهة في خلفية العارض، ومقياس الخط، وLights Out، والتراكب المعلوماتي للعدسة المكبرة، وأدلة الاقتصاص. تغيّر هذه التفضيلات مظهر مساحة العمل من دون تغيير البكسلات المصدّرة.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "تتحكم الواجهة في خلفية العارض، ومقياس الخط للنصوص في التطبيق، وإطفاء الأنوار، وتراكب معلومات المكبّرة، وأدلة الاقتصاص. تغيّر هذه التفضيلات مظهر مساحة العمل دون تغيير وحدات البكسل المُصدَّرة.",
     "Interpret the preview": "تفسير المعاينة",
     "Intersect": "تقاطع",
     "Intersect with selected mask": "التقاطع مع القناع المحدد",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "لشرح ما كنت تفعله، استخدم مساعدة → الإبلاغ عن مشكلة… على Mac، أو افتح issue على GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "لتعديل مراقبة موجودة، اخترها في المجلدات الخاضعة للمراقبة. تظهر كل مراقبة محفوظة في هذه القائمة. اختر مجلد مراقبة جديدًا لمجلد آخر، أو استخدم حذف المراقبة لإيقاف مراقبة المجلد المحدد. لا يؤدي ذلك إلى حذف صوره.",
     "To export, choose a Selected preset and Export format, then click Export….": "للتصدير، اختر إعدادًا مسبقًا محددًا وتنسيق التصدير، ثم انقر تصدير….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "للعثور على الملف الأصلي لصورة، انقر بزر الماوس الأيمن على صورتها المصغّرة واختر إظهار في Finder أو إظهار في مستكشف الملفات أو إظهار في مدير الملفات. على Mac، يمكنك أيضًا النقر بزر الماوس الأيمن على الصورة في العارض أو اختيار صورة ← إظهار في Finder (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "للاستيراد، انقر Import… واختر ملفات الإعدادات المسبقة. ويدعم تطبيق Mac أيضًا اختيار مجلد إعدادات مسبقة كامل.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "للحكم على تعديل مقابل أصله، استخدم المقارنة قبل/بعد ضمن التفاصيل؛ أما الاستعراض فهو للاختيار بين الإطارات المختلفة.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "لتعيين افتراضيات RAW الخاصة بالكاميرا، افتح صورة RAW واضبط إعدادات RAW الخاصة بها.",

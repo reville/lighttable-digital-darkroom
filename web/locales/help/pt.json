@@ -432,6 +432,7 @@
           "title": "Ações da pasta",
           "paragraphs": [
             "O menu ••• de uma pasta inclui Mostrar no Finder no Mac, Mostrar no Explorador de Arquivos no Windows ou Mostrar no Gerenciador de Arquivos no Linux. Para a pasta atual, Sincronizar pasta atualiza a visualização. Pastas ••• → Redigitalizar pastas digitaliza as origens do catálogo.",
+            "Para localizar o arquivo original de uma foto, clique com o botão direito na miniatura e escolha Mostrar no Finder, Mostrar no Explorador de Arquivos ou Mostrar no Gerenciador de Arquivos. No Mac, você também pode clicar com o botão direito na foto no visualizador ou escolher Foto → Mostrar no Finder (Command+R).",
             "Remover do LightTable remove uma raiz adicionada da lista de origens do app; isso não move os arquivos originais para o Lixo. A ação é oferecida quando há mais de uma origem disponível."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Interface e comportamento",
           "paragraphs": [
             "A maioria das alterações nas configurações é salva automaticamente. Idioma usa Aplicar idioma e recarrega a janela depois de salvar as edições. Geral também controla Avanço automático após selecionar, rejeitar ou avaliar, notificações de conclusão, verificações de atualização e se as compilações lançadas enviam relatórios de falha.",
-            "Interface controla o fundo do visualizador, a escala da fonte, Lights Out, a sobreposição de informações da lupa e as guias de corte. Essas preferências alteram a aparência do espaço de trabalho sem modificar os pixels exportados.",
+            "Interface controla o plano de fundo do visualizador, a escala da fonte dos textos em todo o aplicativo, Luzes apagadas, a sobreposição de informações da lupa e as guias de corte. Essas preferências alteram a aparência do espaço de trabalho sem modificar os pixels exportados.",
             "Zoom suave, em Configurações → Interface, ativa ou desativa a animação para Ajustar, 1:1, botões de zoom e atalhos. Sua escolha prevalece sobre Reduzir Movimento; até você escolher, o LightTable segue o ajuste do sistema. Rolagem, gestos de pinça e arraste respondem diretamente.",
             "Arquivos e metadados controla edições portáteis do LightTable ao lado dos originais, gravação automática de XMP, pareamento RAW/JPEG e entrada de palavras-chave. As edições portáteis completas usam .lighttable-state.json; XMP carrega edições e metadados compatíveis. A sincronização XMP preserva campos não relacionados e relata alterações externas conflitantes; leia metadados de Exchange por meio de sidecars XMP para o fluxo de trabalho compatível. As edições portáteis do LightTable incluem cópias virtuais. Ao reabrir uma pasta, as edições já salvas no catálogo são mantidas."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "pt",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

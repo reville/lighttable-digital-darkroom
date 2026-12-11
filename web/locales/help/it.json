@@ -432,6 +432,7 @@
           "title": "Azioni cartella",
           "paragraphs": [
             "Il menu ••• di una cartella include Mostra nel Finder su Mac, Mostra in Esplora file su Windows o Mostra in Gestione file su Linux. Per la cartella corrente, Sincronizza cartella aggiorna la visualizzazione. Cartelle ••• → Riscansiona cartelle scansiona le origini del catalogo.",
+            "Per trovare il file originale di una foto, fai clic con il tasto destro sulla miniatura e scegli Mostra nel Finder, Mostra in Esplora file oppure Mostra in Gestione file. Su Mac, puoi anche fare clic con il tasto destro sulla foto nel visualizzatore oppure scegliere Foto → Mostra nel Finder (Comando+R).",
             "Rimuovi da LightTable rimuove un'origine aggiunta dall'elenco sorgenti dell'app; non sposta i file originali nel Cestino. L'azione è disponibile quando è presente più di una sorgente."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Interfaccia e comportamento",
           "paragraphs": [
             "La maggior parte delle modifiche alle impostazioni viene salvata automaticamente. Lingua usa Applica lingua e ricarica la finestra dopo il salvataggio delle modifiche. Generale controlla anche l'Avanzamento automatico dopo la selezione, il rifiuto o la valutazione, le notifiche di completamento, i controlli degli aggiornamenti e se le build rilasciate inviano report di crash.",
-            "I controlli dell’interfaccia regolano lo sfondo del visualizzatore, la scala del carattere, Lights Out, la sovrapposizione informativa della lente e le guide di ritaglio. Queste preferenze modificano l’aspetto dell’area di lavoro senza cambiare i pixel esportati.",
+            "Interfaccia controlla lo sfondo del visualizzatore, la scala dei caratteri per il testo nell’app, Schermo spento, la sovrapposizione delle informazioni nella lente d’ingrandimento e le guide per ritagliare. Queste preferenze modificano l’aspetto dell’area di lavoro senza alterare i pixel esportati.",
             "Zoom fluido in Impostazioni → Interfaccia attiva o disattiva le animazioni per Adatta, 1:1, i pulsanti dello zoom e le scorciatoie. La tua scelta ha la precedenza su Riduci movimento; finché non scegli, LightTable segue le impostazioni di sistema. Scorrimento, pizzicamento e trascinamento rispondono direttamente.",
             "File e metadati controlla le modifiche portatili di LightTable accanto agli originali, la scrittura automatica XMP, l'abbinamento RAW/JPEG e l'inserimento di parole chiave. Le modifiche portatili complete usano .lighttable-state.json; XMP trasporta le modifiche e i metadati compatibili. La sincronizzazione XMP conserva i campi non correlati e segnala i conflitti delle modifiche esterne; leggi i metadati di Exchange tramite i sidecar XMP per il flusso di lavoro supportato. Le modifiche portatili di LightTable includono le copie virtuali. Quando riapri una cartella, le modifiche già salvate nel catalogo vengono mantenute."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "it",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "pt",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Inspecione as fotos rejeitadas. Verifique as configurações de arquivo pareado e expanda quaisquer pilhas se você espera incluir os demais membros.",
     "Interface": "Interface",
     "Interface and behavior": "Interface e comportamento",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interface controla o fundo do visualizador, a escala da fonte, Lights Out, a sobreposição de informações da lupa e as guias de corte. Essas preferências alteram a aparência do espaço de trabalho sem modificar os pixels exportados.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interface controla o plano de fundo do visualizador, a escala da fonte dos textos em todo o aplicativo, Luzes apagadas, a sobreposição de informações da lupa e as guias de corte. Essas preferências alteram a aparência do espaço de trabalho sem modificar os pixels exportados.",
     "Interpret the preview": "Interpretar a pré-visualização",
     "Intersect": "Interseção",
     "Intersect with selected mask": "Interseção com a máscara selecionada",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Para descrever o que você estava fazendo, use Ajuda → Relatar um problema… em um Mac, ou abra um issue no GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Para editar uma observação existente, escolha-a em Pastas observadas. Cada observação salva aparece nesta lista. Escolha Nova pasta observada para outra pasta ou use Excluir observação para parar de observar a pasta selecionada. Isso não exclui as fotos dela.",
     "To export, choose a Selected preset and Export format, then click Export….": "Para exportar, escolha uma predefinição Selecionada e um Formato de exportação e clique em Exportar….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Para localizar o arquivo original de uma foto, clique com o botão direito na miniatura e escolha Mostrar no Finder, Mostrar no Explorador de Arquivos ou Mostrar no Gerenciador de Arquivos. No Mac, você também pode clicar com o botão direito na foto no visualizador ou escolher Foto → Mostrar no Finder (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Para importar, clique em Import… e escolha os arquivos de predefinição. O app para Mac também permite escolher uma pasta inteira de predefinições.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Para julgar uma edição em relação ao original, use Comparar antes/depois em Detalhe; Varredura serve para escolher entre quadros diferentes.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Para definir padrões RAW específicos da câmera, abra uma foto RAW e ajuste suas configurações RAW.",

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "vi",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Kiểm tra các ảnh bị từ chối. Kiểm tra cài đặt tệp ghép cặp và mở rộng bất kỳ ngăn xếp nào nếu bạn muốn bao gồm các thành viên khác của chúng.",
     "Interface": "Giao diện",
     "Interface and behavior": "Giao diện và hành vi",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Các điều khiển giao diện gồm nền trình xem, thang phông chữ, Lights Out, lớp phủ thông tin loupe và hướng dẫn cắt xén. Các tùy chọn này thay đổi giao diện không gian làm việc mà không làm thay đổi pixel đã xuất.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Giao diện điều khiển màu nền của trình xem, tỷ lệ phông chữ cho văn bản trong toàn bộ ứng dụng, Tắt đèn, lớp phủ thông tin kính lúp và đường căn chỉnh cắt xén. Các tùy chọn này thay đổi giao diện không gian làm việc mà không làm thay đổi điểm ảnh khi xuất.",
     "Interpret the preview": "Diễn giải bản xem trước",
     "Intersect": "Giao nhau",
     "Intersect with selected mask": "Giao nhau với mặt nạ đã chọn",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Để mô tả những gì bạn đã làm, hãy dùng Trợ giúp → Báo cáo sự cố… trên máy Mac, hoặc mở một issue trên GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Để chỉnh sửa một mục theo dõi hiện có, hãy chọn nó trong Các thư mục được theo dõi. Mọi mục theo dõi đã lưu đều xuất hiện trong danh sách này. Chọn Thư mục được theo dõi mới cho một thư mục khác, hoặc dùng Xóa theo dõi để ngừng theo dõi thư mục đã chọn. Thao tác này không xóa ảnh của nó.",
     "To export, choose a Selected preset and Export format, then click Export….": "Để xuất, hãy chọn một thiết lập sẵn Đã chọn và Định dạng xuất, rồi bấm Xuất….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Để tìm tệp gốc của một ảnh, hãy nhấp chuột phải vào hình thu nhỏ của ảnh rồi chọn Hiển thị trong Finder, Hiển thị trong Trình khám phá tệp hoặc Hiển thị trong Trình quản lý tệp. Trên máy Mac, bạn cũng có thể nhấp chuột phải vào ảnh trong trình xem hoặc chọn Ảnh → Hiển thị trong Finder (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Để nhập, nhấp Import… và chọn các tệp thiết lập sẵn. Ứng dụng Mac cũng hỗ trợ chọn toàn bộ một thư mục thiết lập sẵn.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Để đánh giá một chỉnh sửa so với bản gốc, dùng so sánh trước/sau trong Detail; Survey dùng để chọn giữa các khung hình khác nhau.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Để đặt mặc định RAW theo từng máy ảnh, hãy mở một ảnh RAW và điều chỉnh cài đặt RAW của nó.",
@@ -4643,238 +4644,316 @@
   },
   "plurals": {
     " · {count} paired file linked": {
-      "other": " · đã liên kết {count} tệp ghép cặp"
+      "other": " · đã liên kết {count} tệp ghép cặp",
+      "one": " · đã liên kết {count} tệp ghép cặp"
     },
     "Added {count} photo to Quick Collection": {
-      "other": "Đã thêm {count} ảnh vào Bộ sưu tập nhanh"
+      "other": "Đã thêm {count} ảnh vào Bộ sưu tập nhanh",
+      "one": "Đã thêm {count} ảnh vào Bộ sưu tập nhanh"
     },
     "Contact sheet saved to {path}. {count} photo was skipped.": {
-      "other": "Đã lưu bảng ảnh thu nhỏ vào {path}. Đã bỏ qua {count} ảnh."
+      "other": "Đã lưu bảng ảnh thu nhỏ vào {path}. Đã bỏ qua {count} ảnh.",
+      "one": "Đã lưu bảng ảnh thu nhỏ vào {path}. Đã bỏ qua {count} ảnh."
     },
     "Corrected {count} capture. You can also restore capture-time steps in History.": {
-      "other": "Đã sửa {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử."
+      "other": "Đã sửa {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử.",
+      "one": "Đã sửa {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử."
     },
     "Export {count} Photo": {
-      "other": "Xuất {count} ảnh"
+      "other": "Xuất {count} ảnh",
+      "one": "Xuất {count} ảnh"
     },
     "Exporting {count} photo to {destination}…": {
-      "other": "Đang xuất {count} ảnh tới {destination}…"
+      "other": "Đang xuất {count} ảnh tới {destination}…",
+      "one": "Đang xuất {count} ảnh tới {destination}…"
     },
     "Flag {count} photo as a pick": {
-      "other": "Gắn cờ {count} ảnh làm ảnh chọn"
+      "other": "Gắn cờ {count} ảnh làm ảnh chọn",
+      "one": "Gắn cờ {count} ảnh làm ảnh chọn"
     },
     "Flag {count} photo as a reject": {
-      "other": "Gắn cờ {count} ảnh làm ảnh từ chối"
+      "other": "Gắn cờ {count} ảnh làm ảnh từ chối",
+      "one": "Gắn cờ {count} ảnh làm ảnh từ chối"
     },
     "Imported {count} photo from Apple Photos{value}": {
-      "other": "Đã nhập {count} ảnh từ Apple Photos{value}"
+      "other": "Đã nhập {count} ảnh từ Apple Photos{value}",
+      "one": "Đã nhập {count} ảnh từ Apple Photos{value}"
     },
     "Imported {value} preset": {
-      "other": "Đã nhập {value} thiết lập sẵn"
+      "other": "Đã nhập {value} thiết lập sẵn",
+      "one": "Đã nhập {value} thiết lập sẵn"
     },
     "Local recovery found changes for {count} photo. Restoring replaces their saved edits with these recovered changes.": {
-      "other": "Khôi phục cục bộ đã tìm thấy thay đổi cho {count} ảnh. Khôi phục sẽ thay thế các chỉnh sửa đã lưu của chúng bằng các thay đổi đã khôi phục này."
+      "other": "Khôi phục cục bộ đã tìm thấy thay đổi cho {count} ảnh. Khôi phục sẽ thay thế các chỉnh sửa đã lưu của chúng bằng các thay đổi đã khôi phục này.",
+      "one": "Khôi phục cục bộ đã tìm thấy thay đổi cho {count} ảnh. Khôi phục sẽ thay thế các chỉnh sửa đã lưu của chúng bằng các thay đổi đã khôi phục này."
     },
     "Marked {count} photo": {
-      "other": "Đã đánh dấu {count} ảnh"
+      "other": "Đã đánh dấu {count} ảnh",
+      "one": "Đã đánh dấu {count} ảnh"
     },
     "Move {count} rejected photo to the Trash? Sidecars go with them. Paired files hidden from this view stay in the library. Choose Both in pair settings to include them.": {
-      "other": "Chuyển {count} ảnh bị từ chối vào Thùng rác? Các sidecar sẽ đi cùng. Các tệp ghép cặp bị ẩn khỏi khung nhìn này vẫn ở lại trong thư viện. Chọn Cả hai trong cài đặt ghép cặp để bao gồm chúng."
+      "other": "Chuyển {count} ảnh bị từ chối vào Thùng rác? Các sidecar sẽ đi cùng. Các tệp ghép cặp bị ẩn khỏi khung nhìn này vẫn ở lại trong thư viện. Chọn Cả hai trong cài đặt ghép cặp để bao gồm chúng.",
+      "one": "Chuyển {count} ảnh bị từ chối vào Thùng rác? Các sidecar sẽ đi cùng. Các tệp ghép cặp bị ẩn khỏi khung nhìn này vẫn ở lại trong thư viện. Chọn Cả hai trong cài đặt ghép cặp để bao gồm chúng."
     },
     "Pasted to {count} photo": {
-      "other": "Đã dán vào {count} ảnh"
+      "other": "Đã dán vào {count} ảnh",
+      "one": "Đã dán vào {count} ảnh"
     },
     "Picked {count} photo": {
-      "other": "Đã chọn {count} ảnh"
+      "other": "Đã chọn {count} ảnh",
+      "one": "Đã chọn {count} ảnh"
     },
     "Rejected {count} photo": {
-      "other": "Đã từ chối {count} ảnh"
+      "other": "Đã từ chối {count} ảnh",
+      "one": "Đã từ chối {count} ảnh"
     },
     "Relinked {count} photo; {unmatched} not found there.": {
-      "other": "Đã liên kết lại {count} ảnh; {unmatched} không tìm thấy ở đó."
+      "other": "Đã liên kết lại {count} ảnh; {unmatched} không tìm thấy ở đó.",
+      "one": "Đã liên kết lại {count} ảnh; {unmatched} không tìm thấy ở đó."
     },
     "Relinked; {count} photo verified by content and {sampled} sampled.": {
-      "other": "Đã liên kết lại; {count} ảnh được xác minh theo nội dung và {sampled} ảnh được lấy mẫu."
+      "other": "Đã liên kết lại; {count} ảnh được xác minh theo nội dung và {sampled} ảnh được lấy mẫu.",
+      "one": "Đã liên kết lại; {count} ảnh được xác minh theo nội dung và {sampled} ảnh được lấy mẫu."
     },
     "Removed generated masks from {count} photo": {
-      "other": "Đã xóa mặt nạ được tạo từ {count} ảnh"
+      "other": "Đã xóa mặt nạ được tạo từ {count} ảnh",
+      "one": "Đã xóa mặt nạ được tạo từ {count} ảnh"
     },
     "Removed {count} photo from Quick Collection": {
-      "other": "Đã xóa {count} ảnh khỏi Bộ sưu tập nhanh"
+      "other": "Đã xóa {count} ảnh khỏi Bộ sưu tập nhanh",
+      "one": "Đã xóa {count} ảnh khỏi Bộ sưu tập nhanh"
     },
     "Restored {count} capture. You can also restore capture-time steps in History.": {
-      "other": "Đã khôi phục {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử."
+      "other": "Đã khôi phục {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử.",
+      "one": "Đã khôi phục {count} ảnh chụp. Bạn cũng có thể khôi phục các bước theo thời gian chụp trong Lịch sử."
     },
     "Restored {count} photo flag. Later flag changes are preserved.": {
-      "other": "Đã khôi phục cờ của {count} ảnh. Các thay đổi cờ sau đó được giữ nguyên."
+      "other": "Đã khôi phục cờ của {count} ảnh. Các thay đổi cờ sau đó được giữ nguyên.",
+      "one": "Đã khôi phục cờ của {count} ảnh. Các thay đổi cờ sau đó được giữ nguyên."
     },
     "Wrote {count} sidecar.": {
-      "other": "Đã ghi {count} sidecar."
+      "other": "Đã ghi {count} sidecar.",
+      "one": "Đã ghi {count} sidecar."
     },
     "{count} already added": {
-      "other": "{count} đã được thêm"
+      "other": "{count} đã được thêm",
+      "one": "{count} đã được thêm"
     },
     "{count} already in the catalog": {
-      "other": "{count} đã có trong danh mục"
+      "other": "{count} đã có trong danh mục",
+      "one": "{count} đã có trong danh mục"
     },
     "{count} article": {
-      "other": "{count} bài viết"
+      "other": "{count} bài viết",
+      "one": "{count} bài viết"
     },
     "{count} capture will change. Originals stay unchanged.": {
-      "other": "{count} lần chụp sẽ thay đổi. Ảnh gốc vẫn không đổi."
+      "other": "{count} lần chụp sẽ thay đổi. Ảnh gốc vẫn không đổi.",
+      "one": "{count} lần chụp sẽ thay đổi. Ảnh gốc vẫn không đổi."
     },
     "{count} cloud-only photo skipped; download it in Finder and scan again.": {
-      "other": "đã bỏ qua {count} ảnh chỉ có trên đám mây; hãy tải xuống trong Finder rồi quét lại."
+      "other": "đã bỏ qua {count} ảnh chỉ có trên đám mây; hãy tải xuống trong Finder rồi quét lại.",
+      "one": "đã bỏ qua {count} ảnh chỉ có trên đám mây; hãy tải chúng xuống trong Finder rồi quét lại."
     },
     "{count} could not be imported.": {
-      "other": "Không thể nhập {count}."
+      "other": "Không thể nhập {count}.",
+      "one": "Không thể nhập {count}."
     },
     "{count} could not be imported. Run this import again to retry.": {
-      "other": "Không thể nhập {count}. Hãy chạy lại lần nhập này để thử lại."
+      "other": "Không thể nhập {count}. Hãy chạy lại lần nhập này để thử lại.",
+      "one": "Không thể nhập {count}. Hãy chạy lại lần nhập này để thử lại."
     },
     "{count} crash while {stage} · {time} · set aside": {
-      "other": "{count} lần crash trong khi {stage} · {time} · để riêng"
+      "other": "{count} lần crash trong khi {stage} · {time} · để riêng",
+      "one": "{count} lần crash trong khi {stage} · {time} · để riêng"
     },
     "{count} crash while {stage} · {time} · still open": {
-      "other": "{count} lần crash trong khi {stage} · {time} · vẫn mở"
+      "other": "{count} lần crash trong khi {stage} · {time} · vẫn mở",
+      "one": "{count} lần crash trong khi {stage} · {time} · vẫn mở"
     },
     "{count} damaged recovery draft kept for repair; other drafts remain available.": {
-      "other": "Đã giữ lại {count} bản nháp khôi phục bị hư hỏng để sửa chữa; các bản nháp khác vẫn khả dụng."
+      "other": "Đã giữ lại {count} bản nháp khôi phục bị hư hỏng để sửa chữa; các bản nháp khác vẫn khả dụng.",
+      "one": "Đã giữ lại {count} bản nháp khôi phục bị hư hỏng để sửa chữa; các bản nháp khác vẫn khả dụng."
     },
     "{count} duplicate group covering {files}.": {
-      "other": "{count} nhóm ảnh trùng lặp bao phủ {files}."
+      "other": "{count} nhóm ảnh trùng lặp bao phủ {files}.",
+      "one": "{count} nhóm ảnh trùng lặp bao phủ {files}."
     },
     "{count} empty file": {
-      "other": "{count} tệp trống"
+      "other": "{count} tệp trống",
+      "one": "{count} tệp trống"
     },
     "{count} error": {
-      "other": "{count} lỗi"
+      "other": "{count} lỗi",
+      "one": "{count} lỗi"
     },
     "{count} face": {
-      "other": "{count} khuôn mặt"
+      "other": "{count} khuôn mặt",
+      "one": "{count} khuôn mặt"
     },
     "{count} face detected": {
-      "other": "đã phát hiện {count} khuôn mặt"
+      "other": "đã phát hiện {count} khuôn mặt",
+      "one": "đã phát hiện {count} khuôn mặt"
     },
     "{count} face found": {
-      "other": "tìm thấy {count} khuôn mặt"
+      "other": "tìm thấy {count} khuôn mặt",
+      "one": "tìm thấy {count} khuôn mặt"
     },
     "{count} failed": {
-      "other": "{count} lỗi"
+      "other": "{count} lỗi",
+      "one": "{count} lỗi"
     },
     "{count} file": {
-      "other": "{count} tệp"
+      "other": "{count} tệp",
+      "one": "{count} tệp"
     },
     "{count} file not downloaded": {
-      "other": "{count} tệp chưa được tải xuống"
+      "other": "{count} tệp chưa được tải xuống",
+      "one": "{count} tệp chưa được tải xuống"
     },
     "{count} group": {
-      "other": "{count} nhóm"
+      "other": "{count} nhóm",
+      "one": "{count} nhóm"
     },
     "{count} indexed photo remains local until deleted.": {
-      "other": "{count} ảnh đã được lập chỉ mục vẫn ở cục bộ cho đến khi bị xóa."
+      "other": "{count} ảnh đã được lập chỉ mục vẫn ở cục bộ cho đến khi bị xóa.",
+      "one": "{count} ảnh đã được lập chỉ mục vẫn ở cục bộ cho đến khi bị xóa."
     },
     "{count} mark found": {
-      "other": "Tìm thấy {count} vết"
+      "other": "Tìm thấy {count} vết",
+      "one": "Tìm thấy {count} vết"
     },
     "{count} matching photo shown: {criteria}.": {
-      "other": "Đã hiển thị {count} ảnh khớp: {criteria}."
+      "other": "Đã hiển thị {count} ảnh khớp: {criteria}.",
+      "one": "Đã hiển thị {count} ảnh khớp: {criteria}."
     },
     "{count} minimum alignment inlier": {
-      "other": "{count} điểm khớp căn chỉnh tối thiểu"
+      "other": "{count} điểm khớp căn chỉnh tối thiểu",
+      "one": "{count} điểm khớp căn chỉnh tối thiểu"
     },
     "{count} original could not be found; reconnect its folder to edit it.": {
-      "other": "Không thể tìm thấy {count} ảnh gốc; hãy kết nối lại thư mục của chúng để chỉnh sửa."
+      "other": "Không thể tìm thấy {count} ảnh gốc; hãy kết nối lại thư mục của chúng để chỉnh sửa.",
+      "one": "Không thể tìm thấy {count} ảnh gốc; hãy kết nối lại các thư mục của chúng để chỉnh sửa."
     },
     "{count} original could not be imported. Check your connection and available disk space, then try again.": {
-      "other": "Không thể nhập {count} bản gốc. Hãy kiểm tra kết nối và dung lượng đĩa còn trống, rồi thử lại."
+      "other": "Không thể nhập {count} bản gốc. Hãy kiểm tra kết nối và dung lượng đĩa còn trống, rồi thử lại.",
+      "one": "Không thể nhập bất kỳ bản gốc nào trong {count}. Hãy kiểm tra kết nối và dung lượng đĩa còn trống, rồi thử lại."
     },
     "{count} original imported": {
-      "other": "Đã nhập {count} bản gốc"
+      "other": "Đã nhập {count} bản gốc",
+      "one": "Đã nhập {count} bản gốc"
     },
     "{count} photo": {
-      "other": "{count} ảnh"
+      "other": "{count} ảnh",
+      "one": "{count} ảnh"
     },
     "{count} photo added. Your original catalog is unchanged.": {
-      "other": "Đã thêm {count} ảnh. Danh mục gốc của bạn không thay đổi."
+      "other": "Đã thêm {count} ảnh. Danh mục gốc của bạn không thay đổi.",
+      "one": "Đã thêm {count} ảnh. Danh mục gốc của bạn không thay đổi."
     },
     "{count} photo copied": {
-      "other": "Đã sao chép {count} ảnh"
+      "other": "Đã sao chép {count} ảnh",
+      "one": "Đã sao chép {count} ảnh"
     },
     "{count} photo exported": {
-      "other": "Đã xuất {count} ảnh"
+      "other": "Đã xuất {count} ảnh",
+      "one": "Đã xuất {count} ảnh"
     },
     "{count} photo from the export selection": {
-      "other": "{count} ảnh từ lựa chọn xuất"
+      "other": "{count} ảnh từ lựa chọn xuất",
+      "one": "{count} ảnh từ lựa chọn xuất"
     },
     "{count} photo imported.": {
-      "other": "Đã nhập {count} ảnh."
+      "other": "Đã nhập {count} ảnh.",
+      "one": "Đã nhập {count} ảnh."
     },
     "{count} photo indexed on this Mac.": {
-      "other": "Đã lập chỉ mục {count} ảnh trên máy Mac này."
+      "other": "Đã lập chỉ mục {count} ảnh trên máy Mac này.",
+      "one": "Đã lập chỉ mục {count} ảnh trên máy Mac này."
     },
     "{count} photo restored": {
-      "other": "Đã khôi phục {count} ảnh"
+      "other": "Đã khôi phục {count} ảnh",
+      "one": "Đã khôi phục {count} ảnh"
     },
     "{count} photo selected": {
-      "other": "Đã chọn {count} ảnh"
+      "other": "Đã chọn {count} ảnh",
+      "one": "Đã chọn {count} ảnh"
     },
     "{count} photo skipped{reasons}. Download or restore the originals, then rebuild the index.": {
-      "other": "{count} ảnh đã bỏ qua{reasons}. Hãy tải xuống hoặc khôi phục các bản gốc, rồi xây dựng lại chỉ mục."
+      "other": "{count} ảnh đã bỏ qua{reasons}. Hãy tải xuống hoặc khôi phục các bản gốc, rồi xây dựng lại chỉ mục.",
+      "one": "Đã bỏ qua {count} ảnh{reasons}. Hãy tải xuống hoặc khôi phục các bản gốc, rồi xây dựng lại chỉ mục."
     },
     "{count} photo updated": {
-      "other": "Đã cập nhật {count} ảnh"
+      "other": "Đã cập nhật {count} ảnh",
+      "one": "Đã cập nhật {count} ảnh"
     },
     "{count} picked photo": {
-      "other": "{count} ảnh đã chọn"
+      "other": "{count} ảnh đã chọn",
+      "one": "{count} ảnh đã chọn"
     },
     "{count} preset file could not be read": {
-      "other": "không thể đọc {count} tệp thiết lập sẵn"
+      "other": "không thể đọc {count} tệp thiết lập sẵn",
+      "one": "Không thể đọc {count} tệp thiết lập sẵn"
     },
     "{count} rated photo": {
-      "other": "{count} ảnh đã gắn sao"
+      "other": "{count} ảnh đã gắn sao",
+      "one": "{count} ảnh đã gắn sao"
     },
     "{count} selected": {
-      "other": "Đã chọn {count}"
+      "other": "Đã chọn {count}",
+      "one": "Đã chọn {count}"
     },
     "{count} selected photo": {
-      "other": "{count} ảnh đã chọn"
+      "other": "{count} ảnh đã chọn",
+      "one": "{count} ảnh đã chọn"
     },
     "{count} sidecar needs retry. Edits are safe in the catalog. Reconnect the folder or check write permission, then Write now.": {
-      "other": "{count} sidecar cần thử lại. Các chỉnh sửa an toàn trong danh mục. Kết nối lại thư mục hoặc kiểm tra quyền ghi, rồi Ghi ngay."
+      "other": "{count} sidecar cần thử lại. Các chỉnh sửa an toàn trong danh mục. Kết nối lại thư mục hoặc kiểm tra quyền ghi, rồi Ghi ngay.",
+      "one": "{count} sidecar cần thử lại. Các chỉnh sửa vẫn an toàn trong danh mục. Kết nối lại thư mục hoặc kiểm tra quyền ghi, rồi chọn Ghi ngay."
     },
     "{count} sidecar waiting to be written.": {
-      "other": "{count} sidecar đang chờ được ghi."
+      "other": "{count} sidecar đang chờ được ghi.",
+      "one": "{count} sidecar đang chờ được ghi."
     },
     "{count} source": {
-      "other": "{count} nguồn"
+      "other": "{count} nguồn",
+      "one": "{count} nguồn"
     },
     "{count} unavailable file": {
-      "other": "{count} tệp không khả dụng"
+      "other": "{count} tệp không khả dụng",
+      "one": "{count} tệp không khả dụng"
     },
     "{count} unavailable photo skipped": {
-      "other": "Đã bỏ qua {count} ảnh không khả dụng"
+      "other": "Đã bỏ qua {count} ảnh không khả dụng",
+      "one": "Đã bỏ qua {count} ảnh không khả dụng"
     },
     "{count} unsupported setting skipped": {
-      "other": "Đã bỏ qua {count} cài đặt không được hỗ trợ"
+      "other": "Đã bỏ qua {count} cài đặt không được hỗ trợ",
+      "one": "Đã bỏ qua {count} cài đặt không được hỗ trợ"
     },
     "{count} unsupported setting skipped: {details}": {
-      "other": "Đã bỏ qua {count} cài đặt không được hỗ trợ: {details}"
+      "other": "Đã bỏ qua {count} cài đặt không được hỗ trợ: {details}",
+      "one": "Đã bỏ qua {count} cài đặt không được hỗ trợ: {details}"
     },
     "{count} warning": {
-      "other": "{count} cảnh báo"
+      "other": "{count} cảnh báo",
+      "one": "{count} cảnh báo"
     },
     "{message} {completed} of {count} original": {
-      "other": "{message} {completed} trong số {count} bản gốc"
+      "other": "{message} {completed} trong số {count} bản gốc",
+      "one": "{message} {completed} trong số {count} bản gốc"
     },
     "{selected} of {count} photo selected, {size} GB": {
-      "other": "đã chọn {selected}/{count} ảnh, {size} GB"
+      "other": "đã chọn {selected}/{count} ảnh, {size} GB",
+      "one": "Đã chọn {selected}/{count} ảnh, {size} GB"
     },
     "{source} · {count} mapped setting": {
-      "other": "{source} · {count} cài đặt đã ánh xạ"
+      "other": "{source} · {count} cài đặt đã ánh xạ",
+      "one": "{source} · {count} cài đặt đã ánh xạ"
     },
     "{value} unexpected exit in the last 24 hours.": {
-      "other": "{value} lần thoát bất thường trong 24 giờ qua."
+      "other": "{value} lần thoát bất thường trong 24 giờ qua.",
+      "one": "{value} lần thoát bất thường trong 24 giờ qua."
     }
   },
   "pluralsDigest": "a2146350b1e2381baffb48c0de9e53f47d2221df7800e62f8772f9f19e31f249"

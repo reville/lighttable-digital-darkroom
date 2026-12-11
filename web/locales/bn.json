@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "bn",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "প্রত্যাখ্যাত ছবিগুলো পরীক্ষা করুন। আপনি যদি তাদের অন্য সদস্যদেরও অন্তর্ভুক্ত করতে চান, তবে paired-file সেটিংস পরীক্ষা করুন এবং যেকোনো stack প্রসারিত করুন।",
     "Interface": "ইন্টারফেস",
     "Interface and behavior": "ইন্টারফেস ও আচরণ",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "ইন্টারফেস ভিউয়ার ব্যাকগ্রাউন্ড, ফন্ট স্কেল, Lights Out, লুপি তথ্য ওভারলে, এবং ক্রপ গাইড নিয়ন্ত্রণ করে। এই পছন্দগুলো রপ্তানি করা পিক্সেল না বদলিয়ে ওয়ার্কস্পেসের চেহারা পরিবর্তন করে।",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "ইন্টারফেস থেকে ভিউয়ারের পটভূমি, অ্যাপের সর্বত্র টেক্সটের ফন্টের আকার, লাইটস আউট, লুপের তথ্য ওভারলে এবং ক্রপ গাইড নিয়ন্ত্রণ করা যায়। এই পছন্দসমূহ রপ্তানি করা পিক্সেল পরিবর্তন না করে কর্মক্ষেত্রের চেহারা বদলায়।",
     "Interpret the preview": "পূর্বরূপ ব্যাখ্যা করুন",
     "Intersect": "ছেদ করুন",
     "Intersect with selected mask": "নির্বাচিত মাস্কের সঙ্গে ছেদ করুন",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "আপনি কী করছিলেন তা বর্ণনা করতে Mac-এ Help → একটি সমস্যা রিপোর্ট করুন… ব্যবহার করুন, অথবা GitHub-এ একটি issue খুলুন।",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "বিদ্যমান watch সম্পাদনা করতে Watched folders-এ সেটি বেছে নিন। সংরক্ষিত প্রতিটি watch এই তালিকায় দেখায়। আরেকটি ফোল্ডারের জন্য New watched folder বেছে নিন, অথবা নির্বাচিত ফোল্ডারটি watching বন্ধ করতে Delete watch ব্যবহার করুন। এতে এর ফটোগুলো মুছে যায় না।",
     "To export, choose a Selected preset and Export format, then click Export….": "রপ্তানি করতে, একটি Selected প্রিসেট এবং Export format বেছে নিন, তারপর Export…-এ ক্লিক করুন।",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "কোনো ফটোর মূল ফাইল খুঁজতে, তার থাম্বনেইলে ডান-ক্লিক করে Finder-এ দেখান, ফাইল এক্সপ্লোরারে দেখান, অথবা ফাইল ম্যানেজারে দেখান বেছে নিন। Mac-এ ভিউয়ারে ফটোতে ডান-ক্লিক করেও এটি করতে পারেন, অথবা ফটো → Finder-এ দেখান (Command+R) বেছে নিন।",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "import করতে, Import…-এ ক্লিক করে preset file বেছে নিন। Mac app-এ পুরো preset folder বেছে নেওয়ার সমর্থনও আছে।",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "একটি সম্পাদনাকে তার মূল ছবির সাথে তুলনা করতে Detail-এ before/after Compare ব্যবহার করুন; Survey ভিন্ন ফ্রেমগুলোর মধ্যে বেছে নেওয়ার জন্য।",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "camera-নির্দিষ্ট RAW default সেট করতে, একটি RAW photo খুলুন এবং এর RAW setting সমন্বয় করুন।",

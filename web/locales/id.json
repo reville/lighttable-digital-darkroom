@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "id",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Periksa foto yang ditolak. Cek pengaturan file pasangan dan perluas tumpukan apa pun jika Anda berharap menyertakan anggota lainnya.",
     "Interface": "Antarmuka",
     "Interface and behavior": "Antarmuka dan perilaku",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Kontrol antarmuka mengatur latar belakang penampil, skala font, Lights Out, overlay info loupe, dan panduan pangkas. Preferensi ini mengubah tampilan ruang kerja tanpa mengubah piksel yang diekspor.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Antarmuka mengatur latar belakang penampil, skala font untuk teks di seluruh aplikasi, Lights Out, lapisan informasi kaca pembesar, dan panduan pangkas. Preferensi ini mengubah tampilan ruang kerja tanpa mengubah piksel yang diekspor.",
     "Interpret the preview": "Interpretasikan pratinjau",
     "Intersect": "Irisan",
     "Intersect with selected mask": "Irisan dengan masker terpilih",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Untuk menjelaskan apa yang sedang Anda lakukan, gunakan Bantuan → Laporkan Masalah… di Mac, atau buka issue di GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Untuk mengedit watch yang sudah ada, pilih di Folder yang dipantau. Setiap watch yang disimpan muncul di daftar ini. Pilih Folder yang dipantau baru untuk folder lain, atau gunakan Hapus watch untuk berhenti memantau folder terpilih. Ini tidak menghapus fotonya.",
     "To export, choose a Selected preset and Export format, then click Export….": "Untuk mengekspor, pilih preset Terpilih dan Format ekspor, lalu klik Ekspor….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Untuk menemukan berkas asli sebuah foto, klik kanan thumbnail-nya lalu pilih Tampilkan di Finder, Tampilkan di Penjelajah Berkas, atau Tampilkan di Manajer Berkas. Di Mac, Anda juga dapat mengeklik kanan foto di penampil atau memilih Foto → Tampilkan di Finder (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Untuk impor, klik Import… dan pilih file preset. Aplikasi Mac juga mendukung pemilihan seluruh folder preset.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Untuk menilai edit terhadap originalnya, gunakan perbandingan sebelum/sesudah di Detail; Survey digunakan untuk memilih di antara bingkai yang berbeda.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Untuk mengatur default RAW khusus kamera, buka foto RAW dan sesuaikan pengaturan RAW-nya.",

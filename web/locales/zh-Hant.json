@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "zh-Hant",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "檢視被拒絕的照片。若你希望包含其其他成員，請檢查配對檔案設定並展開任何堆疊。",
     "Interface": "介面",
     "Interface and behavior": "介面與行為",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "介面可控制檢視器背景、字型縮放、Lights Out、放大鏡資訊覆蓋層與裁切導引線。這些偏好設定只會改變工作區外觀，不會改變匯出的像素。",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "「介面」可控制檢視器背景、整個應用程式中文字的字型縮放比例、熄燈模式、放大鏡資訊疊加層，以及裁切參考線。這些偏好設定會改變工作區外觀，但不會影響匯出的像素。",
     "Interpret the preview": "解讀預覽",
     "Intersect": "交集",
     "Intersect with selected mask": "與已選取的遮罩交集",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "若要描述您當時正在做什麼，請在 Mac 上使用「說明 → 回報問題…」，或在 GitHub 上開啟 issue。",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "若要編輯現有監看項目，請在已監看資料夾中選擇它。每個已儲存的監看項目都會顯示在此清單中。選擇新增已監看資料夾可加入另一個資料夾，或使用刪除監看資料夾來停止監看所選資料夾。這不會刪除其中的相片。",
     "To export, choose a Selected preset and Export format, then click Export….": "若要匯出，請先選擇已選取的預設集與匯出格式，然後按一下匯出…。",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "若要尋找單張相片的原始檔案，請以滑鼠右鍵按一下其縮圖，然後選擇「在 Finder 中顯示」、「在檔案總管中顯示」或「在檔案管理器中顯示」。在 Mac 上，您也可以在檢視器中以滑鼠右鍵按一下相片，或選擇「相片」→「在 Finder 中顯示」（Command+R）。",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "若要匯入，請按一下匯入…並選擇預設集檔案。Mac 版應用程式也支援選擇整個預設集資料夾。",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "若要將某項編輯與其原始版本比較，請在「細節」中使用之前／之後比較；「總覽」則用於在不同畫面之間選擇。",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "若要設定特定相機的 RAW 預設值，請打開 RAW 相片並調整其 RAW 設定。",

@@ -432,6 +432,7 @@
           "title": "Działania folderu",
           "paragraphs": [
             "Menu ••• folderu zawiera na Macu opcję Pokaż w Finderze, w systemie Windows opcję Pokaż w Eksploratorze plików, a w systemie Linux opcję Pokaż w Menedżerze plików. Dla bieżącego folderu Synchronizuj folder odświeża widok. Foldery ••• → Ponownie skanuj foldery skanuje źródła katalogu.",
+            "Aby znaleźć plik oryginalnego zdjęcia, kliknij jego miniaturę prawym przyciskiem myszy i wybierz Pokaż w Finderze, Pokaż w Eksploratorze plików lub Pokaż w Menedżerze plików. Na Macu możesz też kliknąć zdjęcie w podglądzie prawym przyciskiem myszy albo wybrać Zdjęcie → Pokaż w Finderze (Command+R).",
             "Usuń z LightTable usuwa dodany katalog główny z listy źródeł aplikacji; nie przenosi oryginalnych plików do Kosza. Akcja jest dostępna, gdy dostępne jest więcej niż jedno źródło."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Interfejs i zachowanie",
           "paragraphs": [
             "Większość zmian ustawień zapisuje się automatycznie. Język używa opcji Zastosuj język i przeładowuje okno po zapisaniu zmian. Ogólne kontroluje też automatyczne przechodzenie po wybraniu, odrzuceniu lub ocenieniu, powiadomienia o zakończeniu, sprawdzanie aktualizacji oraz to, czy wersje wydane wysyłają raporty o awariach.",
-            "Opcje interfejsu sterują tłem przeglądarki, skalą czcionki, Lights Out, nakładką informacji lupy i prowadnicami kadrowania. Te preferencje zmieniają wygląd obszaru roboczego bez zmiany wyeksportowanych pikseli.",
+            "Interfejs steruje tłem podglądu, skalą czcionki tekstu w całej aplikacji, trybem Lights Out, nakładką informacji lupy i prowadnicami kadrowania. Te preferencje zmieniają wygląd obszaru roboczego, ale nie wpływają na piksele eksportowanych zdjęć.",
             "Opcja Płynne powiększanie w Ustawienia → Interfejs włącza lub wyłącza animacje dla Dopasuj, 1:1, przycisków powiększania i skrótów. Twój wybór ma pierwszeństwo przed opcją Ogranicz ruch; do czasu dokonania wyboru LightTable stosuje ustawienie systemowe. Przewijanie, gest szczypania i przeciąganie reagują bezpośrednio.",
             "Pliki i metadane kontrolują przenośne edycje LightTable obok oryginałów, automatyczny zapis XMP, parowanie RAW/JPEG oraz wprowadzanie słów kluczowych. Pełne przenośne edycje używają .lighttable-state.json; XMP przenosi zgodne edycje i metadane. Synchronizacja XMP zachowuje niepowiązane pola i zgłasza konflikty zmian zewnętrznych; odczytuj metadane Exchange przez sidecary XMP dla obsługiwanego przepływu pracy. Przenośne edycje LightTable obejmują wirtualne kopie. Ponowne otwarcie folderu zachowuje edycje już zapisane w katalogu."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "pl",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

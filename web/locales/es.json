@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "es",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Inspeccione las fotos rechazadas. Compruebe los ajustes de archivo emparejado y expanda cualquier pila si espera incluir sus otros miembros.",
     "Interface": "Interfaz",
     "Interface and behavior": "Interfaz y comportamiento",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "La interfaz controla el fondo del visor, la escala de fuente, Lights Out, la superposición de información de la lupa y las guías de recorte. Estas preferencias cambian la apariencia del espacio de trabajo sin cambiar los píxeles exportados.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interfaz controla el fondo del visor, la escala de fuente del texto en toda la aplicación, Apagar luces, la superposición de información de la lupa y las guías para recortar. Estas preferencias cambian la apariencia del espacio de trabajo sin alterar los píxeles exportados.",
     "Interpret the preview": "Interpretar la vista previa",
     "Intersect": "Intersecar",
     "Intersect with selected mask": "Intersecar con la máscara seleccionada",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Para describir lo que estabas haciendo, usa Ayuda → Informar de un problema… en un Mac, o abre un issue en GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Para editar una vigilancia existente, elígela en Carpetas vigiladas. Cada vigilancia guardada aparece en esta lista. Elige Nueva carpeta vigilada para otra carpeta, o usa Eliminar punto de control para dejar de vigilar la carpeta seleccionada. Esto no elimina sus fotos.",
     "To export, choose a Selected preset and Export format, then click Export….": "Para exportar, elige un ajuste preestablecido seleccionado y un formato de exportación, luego haz clic en Exportar….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Para buscar el archivo original de una foto, haz clic derecho en su miniatura y elige Mostrar en Finder, Mostrar en Explorador de archivos o Mostrar en Gestor de archivos. En Mac, también puedes hacer clic derecho en la foto del visor o elegir Foto → Mostrar en Finder (Comando+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Para importar, haz clic en Importar… y elige los archivos de ajustes preestablecidos. La app para Mac también admite elegir una carpeta completa de ajustes preestablecidos.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Para juzgar una edición frente a su original, use Comparar antes/después en Detalle; Vista general sirve para elegir entre distintos fotogramas.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Para establecer valores predeterminados RAW específicos de cámara, abre una foto RAW y ajusta sus parámetros RAW.",

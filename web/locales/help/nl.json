@@ -432,6 +432,7 @@
           "title": "Mapacties",
           "paragraphs": [
             "Het menu ••• van een map bevat Weergeven in Finder op Mac, Weergeven in Bestandsverkenner op Windows of Weergeven in Bestandsbeheerder op Linux. Voor de huidige map vernieuwt Map synchroniseren de weergave. Mappen ••• → Mappen opnieuw scannen scant de catalogusbronnen.",
+            "Als je het originele bestand van een foto wilt zoeken, klik je met de rechtermuisknop op de miniatuur en kies je Weergeven in Finder, Weergeven in Bestandsverkenner of Weergeven in Bestandsbeheerder. Op de Mac kun je ook met de rechtermuisknop op de foto in de viewer klikken of Foto → Weergeven in Finder kiezen (Command+R).",
             "Verwijderen uit LightTable verwijdert een toegevoegde bron uit de bronlijst van de app; het verplaatst de originele bestanden niet naar de Prullenmand. De actie wordt aangeboden wanneer meer dan één bron beschikbaar is."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Interface en gedrag",
           "paragraphs": [
             "De meeste wijzigingen in instellingen worden automatisch opgeslagen. Taal gebruikt Taal toepassen en laadt het venster opnieuw na het opslaan van wijzigingen. Algemeen regelt ook Automatisch doorgaan na kiezen, afwijzen of beoordelen, voltooiingsmeldingen, controle op updates en of vrijgegeven builds crashrapporten verzenden.",
-            "Interface bestuurt de achtergrond van de viewer, lettergrootte, Lights Out, het overlay met loupe-info en bijsnijdhulplijnen. Deze voorkeuren wijzigen het uiterlijk van de werkruimte zonder de geëxporteerde pixels te wijzigen.",
+            "Interface bepaalt de achtergrond van de viewer, de lettergrootte van tekst in de hele app, Lichten uit, de informatie-overlay van het vergrootglas en de hulplijnen voor bijsnijden. Deze voorkeuren veranderen het uiterlijk van de werkruimte zonder de geëxporteerde pixels te wijzigen.",
             "Vloeiend zoomen onder Instellingen → Interface schakelt animaties voor Passend maken, 1:1, zoomknoppen en sneltoetsen in of uit. Je keuze heeft voorrang op Verminder beweging; tot je kiest, volgt LightTable de systeeminstelling. Scrollen, knijpen en slepen reageren direct.",
             "Bestanden en metagegevens regelt draagbare LightTable-bewerkingen naast originelen, automatisch XMP schrijven, RAW/JPEG-koppeling en invoer van trefwoorden. Volledige draagbare bewerkingen gebruiken .lighttable-state.json; XMP bevat compatibele bewerkingen en metagegevens. XMP-synchronisatie behoudt niet-gerelateerde velden en meldt conflicterende externe wijzigingen; lees Exchange-metagegevens via XMP-sidecars voor de ondersteunde workflow. Draagbare LightTable-bewerkingen bevatten ook virtuele kopieën. Wanneer u een map opnieuw opent, blijven de bewerkingen die al in uw catalogus zijn opgeslagen behouden."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "nl",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

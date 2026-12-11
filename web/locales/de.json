@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "de",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Prüfen Sie die abgelehnten Fotos. Überprüfen Sie die Einstellungen für verknüpfte Dateien und erweitern Sie vorhandene Stapel, wenn Sie erwarten, dass ihre anderen Mitglieder einbezogen werden sollen.",
     "Interface": "Oberfläche",
     "Interface and behavior": "Oberfläche und Verhalten",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Die Oberflächensteuerungen bestimmen den Hintergrund des Betrachters, die Schriftgröße, Lights Out, das Informations-Overlay der Lupe und die Zuschneidehilfen. Diese Einstellungen ändern das Erscheinungsbild des Arbeitsbereichs, ohne exportierte Pixel zu verändern.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Unter Oberfläche steuerst du den Hintergrund der Ansicht, die Schriftgröße für Texte in der gesamten App, Licht aus, die Informationsüberlagerung der Lupe und die Zuschneidehilfen. Diese Einstellungen ändern das Erscheinungsbild des Arbeitsbereichs, nicht jedoch die exportierten Pixel.",
     "Interpret the preview": "Die Vorschau interpretieren",
     "Intersect": "Schnittmenge",
     "Intersect with selected mask": "Mit ausgewählter Maske schneiden",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Um zu beschreiben, was Sie getan haben, verwenden Sie Hilfe → Problem melden… auf einem Mac oder öffnen Sie ein Issue auf GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Um eine vorhandene Beobachtung zu bearbeiten, wählen Sie sie unter Beobachtete Ordner aus. Jede gespeicherte Beobachtung erscheint in dieser Liste. Wählen Sie Neuer Beobachtungsordner für einen weiteren Ordner, oder verwenden Sie Beobachtung löschen, um die Überwachung des ausgewählten Ordners zu beenden. Dadurch werden seine Fotos nicht gelöscht.",
     "To export, choose a Selected preset and Export format, then click Export….": "Zum Exportieren wähle eine Ausgewählte Vorgabe und ein Exportformat aus und klicke dann auf Exportieren….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Um die Originaldatei eines Fotos zu finden, klicke mit der rechten Maustaste auf das Miniaturbild und wähle Im Finder anzeigen, In Datei-Explorer anzeigen oder Im Dateimanager anzeigen. Auf dem Mac kannst du auch mit der rechten Maustaste auf das Foto in der Ansicht klicken oder Foto → Im Finder anzeigen (Befehl+R) wählen.",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Zum Importieren klicken Sie auf Import… und wählen die Vorgabedateien. Die Mac-App unterstützt außerdem die Auswahl eines ganzen Vorgabeordners.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Um eine Bearbeitung mit ihrem Original zu beurteilen, verwenden Sie Vorher/Nachher-Vergleich in Details; Übersicht dient zur Auswahl zwischen verschiedenen Bildern.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Um kamerabezogene RAW-Standardeinstellungen festzulegen, öffnen Sie ein RAW-Foto und passen Sie dessen RAW-Einstellungen an.",
