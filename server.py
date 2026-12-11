@@ -3795,7 +3795,7 @@ class RustEngineClient:
             raise RuntimeError(T("resident Rust engine is not built"))
         if self.process and self.process.poll() is None:
             return self.process
-        if self.process is not None and sys.platform == "linux":
+        if self.process is not None and (IS_WINDOWS or sys.platform == "linux"):
             self.cpu_fallback = True
         if self.process is not None:
             self.close_unlocked()
@@ -3877,7 +3877,7 @@ class RustEngineClient:
                     # A failing driver must not crash each subsequent request.
                     # Keep this client's CPU worker warm for the rest of the
                     # session. A normal request error below leaves it intact.
-                    if sys.platform == "linux":
+                    if IS_WINDOWS or sys.platform == "linux":
                         self.cpu_fallback = True
                     continue
                 if not result.get("ok"):
