@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "th",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "ตรวจทานภาพถ่ายที่ถูกปฏิเสธ ตรวจการตั้งค่าไฟล์คู่ และขยายสแต็กใดๆ หากคุณคาดว่าจะรวมสมาชิกอื่นๆ ของมัน",
     "Interface": "ส่วนติดต่อ",
     "Interface and behavior": "ส่วนติดต่อและพฤติกรรม",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "การควบคุมอินเทอร์เฟซจะกำหนดพื้นหลังของตัวแสดงผล สเกลแบบอักษร Lights Out เลเยอร์ข้อมูลของ loupe และไกด์ครอป ค่ากำหนดเหล่านี้เปลี่ยนลักษณะพื้นที่ทำงานโดยไม่เปลี่ยนพิกเซลที่ส่งออก",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "ส่วนติดต่อใช้ควบคุมพื้นหลังของตัวแสดงภาพ ขนาดแบบอักษรของข้อความทั่วทั้งแอป Lights Out ข้อมูลซ้อนทับในแว่นขยาย และเส้นไกด์ครอป ค่ากำหนดเหล่านี้เปลี่ยนรูปลักษณ์ของพื้นที่ทำงานโดยไม่เปลี่ยนพิกเซลที่ส่งออก",
     "Interpret the preview": "ตีความตัวอย่างก่อนพิมพ์",
     "Intersect": "จุดตัด",
     "Intersect with selected mask": "จุดตัดกับมาสก์ที่เลือก",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "หากต้องการอธิบายว่าคุณกำลังทำอะไรอยู่ ให้ใช้ วิธีใช้ → รายงานปัญหา… บน Mac หรือเปิด issue บน GitHub",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "หากต้องการแก้ไข watch ที่มีอยู่ ให้เลือกจาก Watched folders watch ที่บันทึกไว้แต่ละรายการจะแสดงในรายการนี้ เลือก New watched folder สำหรับโฟลเดอร์อื่น หรือใช้ Delete watch เพื่อหยุดเฝ้าดูโฟลเดอร์ที่เลือก การทำเช่นนี้จะไม่ลบภาพถ่ายในโฟลเดอร์นั้น",
     "To export, choose a Selected preset and Export format, then click Export….": "เพื่อส่งออก ให้เลือกพรีเซ็ตที่เลือกและรูปแบบการส่งออก แล้วคลิก ส่งออก…",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "หากต้องการค้นหาไฟล์ต้นฉบับของภาพถ่าย ให้คลิกขวาที่ภาพขนาดย่อ แล้วเลือกแสดงใน Finder, แสดงในตัวสำรวจไฟล์ หรือแสดงในตัวจัดการไฟล์ บน Mac คุณยังสามารถคลิกขวาที่ภาพถ่ายในตัวแสดงภาพ หรือเลือกภาพถ่าย → แสดงใน Finder (Command+R) ได้อีกด้วย",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "ในการนำเข้า ให้คลิก Import… และเลือกไฟล์พรีเซ็ต แอป Mac ยังรองรับการเลือกทั้งโฟลเดอร์พรีเซ็ต",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "หากต้องการตัดสินการแก้ไขเทียบกับต้นฉบับ ให้ใช้ before/after Compare ใน Detail; Survey ใช้สำหรับเลือกจากเฟรมที่แตกต่างกัน",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "หากต้องการตั้งค่าเริ่มต้น RAW เฉพาะกล้อง ให้เปิดภาพถ่าย RAW แล้วปรับการตั้งค่า RAW ของมัน",

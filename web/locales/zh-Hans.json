@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "检查已拒绝的照片。如果你希望包含它们的其他成员，请检查配对文件设置并展开任何堆栈。",
     "Interface": "界面",
     "Interface and behavior": "界面与行为",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "界面可控制查看器背景、字体缩放、Lights Out、放大镜信息叠加层和裁剪参考线。这些偏好只会改变工作区外观，不会改变导出的像素。",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "“界面”可控制查看器背景、应用中各处文本的字体缩放、熄灯模式、放大镜信息叠加层和裁剪参考线。这些偏好设置会改变工作区外观，但不会改变导出图像的像素。",
     "Interpret the preview": "解读预览",
     "Intersect": "交集",
     "Intersect with selected mask": "与已选择的蒙版求交集",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "要描述你当时正在执行的操作，请在 Mac 上使用 帮助 → 报告问题…，或者在 GitHub 上创建一个问题。",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "要编辑现有监视项，请在已监视的文件夹中选择它。每个已保存的监视项都会显示在此列表中。选择新的已监视文件夹可添加另一个文件夹，或使用删除监听停止监视所选文件夹。这不会删除其中的照片。",
     "To export, choose a Selected preset and Export format, then click Export….": "要导出，请选择一个已选预设和导出格式，然后点击导出…",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "要查找某张照片的原始文件，请右键单击其缩略图，然后选择“在 Finder 中显示”、“在文件浏览器中显示”或“在文件管理器中显示”。在 Mac 上，你也可以在查看器中右键单击照片，或选择“照片”→“在 Finder 中显示”（Command+R）。",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "要导入，请单击导入…并选择预设文件。Mac 应用程序还支持选择整个预设文件夹。",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "要将某个编辑与原图比较，请在“细节”中使用前后比较；“概览”用于在不同画面之间进行选择。",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "要设置相机特定的 RAW 默认值，请打开一张 RAW 照片并调整其 RAW 设置。",

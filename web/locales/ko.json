@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "ko",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "거부된 사진을 검토하세요. 짝 파일 설정을 확인하고 다른 구성원을 포함할 것으로 예상되면 모든 스택을 펼치세요.",
     "Interface": "인터페이스",
     "Interface and behavior": "인터페이스 및 동작",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "인터페이스는 뷰어 배경, 글꼴 크기, Lights Out, 루페 정보 오버레이, 자르기 가이드를 제어합니다. 이러한 환경설정은 내보낸 픽셀을 변경하지 않고 작업 공간의 모양만 바꿉니다.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "인터페이스에서는 뷰어 배경, 앱 전체의 텍스트 글꼴 크기, Lights Out, 루페 정보 오버레이, 자르기 안내선을 설정할 수 있습니다. 이러한 환경 설정은 작업 공간의 표시 방식을 바꾸지만 내보낸 픽셀에는 영향을 주지 않습니다.",
     "Interpret the preview": "미리보기 해석",
     "Intersect": "교집합",
     "Intersect with selected mask": "선택한 마스크와 교집합",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "무엇을 하고 있었는지 설명하려면 Mac에서는 도움말 → 문제 보고…를 사용하거나 GitHub에서 이슈를 여세요.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "기존 감시를 편집하려면 감시 중인 폴더에서 해당 항목을 선택하세요. 저장된 모든 감시는 이 목록에 표시됩니다. 다른 폴더를 추가하려면 새 감시 폴더를 선택하거나, 선택한 폴더의 감시를 중지하려면 감시 삭제를 사용하세요. 사진은 삭제되지 않습니다.",
     "To export, choose a Selected preset and Export format, then click Export….": "내보내려면 선택된 사전 설정과 내보내기 형식을 선택한 다음 내보내기…를 클릭하세요.",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "사진 한 장의 원본 파일을 찾으려면 해당 사진의 썸네일을 마우스 오른쪽 버튼으로 클릭한 다음 Finder에서 표시, 파일 탐색기에서 표시 또는 파일 관리자에서 표시를 선택하세요. Mac에서는 뷰어의 사진을 마우스 오른쪽 버튼으로 클릭하거나 사진 → Finder에서 표시(Command+R)를 선택해도 됩니다.",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "가져오려면 가져오기…를 클릭하고 사전 설정 파일을 선택하세요. Mac 앱은 전체 사전 설정 폴더 선택도 지원합니다.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "편집을 원본과 비교하여 판단하려면 세부 정보의 이전/이후 비교를 사용하세요. 서베이는 서로 다른 프레임 중에서 선택할 때 사용합니다.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "카메라별 RAW 기본값을 설정하려면 RAW 사진을 열고 RAW 설정을 조정하세요.",

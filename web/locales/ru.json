@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "ru",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Проверьте отклоненные фото. Проверьте настройки пары файлов и разверните любые стопки, если ожидаете включить их другие элементы.",
     "Interface": "Интерфейс",
     "Interface and behavior": "Интерфейс и поведение",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Элементы интерфейса управляют фоном просмотрщика, масштабом шрифта, Lights Out, наложением информации лупы и направляющими обрезки. Эти параметры изменяют внешний вид рабочей области, не меняя экспортируемые пиксели.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Интерфейс управляет фоном области просмотра, масштабом шрифта для текста во всём приложении, режимом «Затемнение экрана», информационным наложением в лупе и направляющими обрезки. Эти настройки меняют внешний вид рабочего пространства, но не влияют на пиксели экспортированных изображений.",
     "Interpret the preview": "Интерпретировать предпросмотр",
     "Intersect": "Пересечение",
     "Intersect with selected mask": "Пересечь с выбранной маской",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Чтобы описать, что вы делали, используйте Справка → Сообщить о проблеме… на Mac или откройте issue на GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Чтобы изменить существующую наблюдаемую папку, выберите ее в Наблюдаемые папки. Каждая сохраненная наблюдаемая папка отображается в этом списке. Выберите Новая наблюдаемая папка для другой папки или используйте Удалить watch, чтобы прекратить наблюдение за выбранной папкой. Это не удаляет ее фото.",
     "To export, choose a Selected preset and Export format, then click Export….": "Чтобы экспортировать, выберите выбранный пресет и формат экспорта, затем нажмите «Экспорт…».",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Чтобы найти файл оригинала фотографии, щёлкните правой кнопкой мыши её миниатюру и выберите «Показать в Finder», «Показать в Проводнике файлов» или «Показать в Файловом менеджере». На Mac можно также щёлкнуть фотографию в области просмотра правой кнопкой мыши или выбрать «Фото» → «Показать в Finder» (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Чтобы импортировать, щелкните Import… и выберите файлы пресета. Приложение Mac также поддерживает выбор всей папки пресетов.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Чтобы оценить правку относительно оригинала, используйте сравнение до/после в «Детали»; «Обзор» предназначен для выбора между разными кадрами.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Чтобы задать RAW по умолчанию для конкретной камеры, откройте RAW-фото и измените его RAW-настройки.",

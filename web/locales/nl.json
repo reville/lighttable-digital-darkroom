@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "nl",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Controleer de afgewezen foto's. Controleer de instellingen voor gekoppelde bestanden en vouw eventueel stapels uit als u verwacht de andere leden mee te nemen.",
     "Interface": "Interface",
     "Interface and behavior": "Interface en gedrag",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interface bestuurt de achtergrond van de viewer, lettergrootte, Lights Out, het overlay met loupe-info en bijsnijdhulplijnen. Deze voorkeuren wijzigen het uiterlijk van de werkruimte zonder de geëxporteerde pixels te wijzigen.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interface bepaalt de achtergrond van de viewer, de lettergrootte van tekst in de hele app, Lichten uit, de informatie-overlay van het vergrootglas en de hulplijnen voor bijsnijden. Deze voorkeuren veranderen het uiterlijk van de werkruimte zonder de geëxporteerde pixels te wijzigen.",
     "Interpret the preview": "De voorbeeldweergave interpreteren",
     "Intersect": "Doorsnede",
     "Intersect with selected mask": "Doorsnede met geselecteerd masker",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Gebruik Help → Een probleem melden… op een Mac, of open een issue op GitHub, om te beschrijven wat u aan het doen was.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Om een bestaande watch te bewerken, kiest u deze in Bewaakte mappen. Elke opgeslagen watch verschijnt in deze lijst. Kies Nieuwe bewaakte map voor een andere map, of gebruik Watch verwijderen om het bewaken van de geselecteerde map te stoppen. Dit verwijdert de foto's niet.",
     "To export, choose a Selected preset and Export format, then click Export….": "Kies voor exporteren een Geselecteerde voorinstelling en Exportformaat en klik vervolgens op Exporteren….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Als je het originele bestand van een foto wilt zoeken, klik je met de rechtermuisknop op de miniatuur en kies je Weergeven in Finder, Weergeven in Bestandsverkenner of Weergeven in Bestandsbeheerder. Op de Mac kun je ook met de rechtermuisknop op de foto in de viewer klikken of Foto → Weergeven in Finder kiezen (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Klik om te importeren op Importeren… en kies de voorinstellingsbestanden. De Mac-app ondersteunt ook het kiezen van een volledige voorinstellingenmap.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Om een bewerking te beoordelen tegenover het origineel, gebruikt u voor/na Vergelijken in Details; Overzicht is bedoeld om tussen verschillende frames te kiezen.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Om cameraspecifieke raw-standaarden in te stellen, open je een raw-foto en pas je de raw-instellingen aan.",

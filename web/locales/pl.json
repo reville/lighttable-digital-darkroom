@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "pl",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Sprawdź odrzucone zdjęcia. Sprawdź ustawienia plików sparowanych i rozwiń dowolne stosy, jeśli oczekujesz uwzględnienia ich pozostałych elementów.",
     "Interface": "Interfejs",
     "Interface and behavior": "Interfejs i zachowanie",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Opcje interfejsu sterują tłem przeglądarki, skalą czcionki, Lights Out, nakładką informacji lupy i prowadnicami kadrowania. Te preferencje zmieniają wygląd obszaru roboczego bez zmiany wyeksportowanych pikseli.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interfejs steruje tłem podglądu, skalą czcionki tekstu w całej aplikacji, trybem Lights Out, nakładką informacji lupy i prowadnicami kadrowania. Te preferencje zmieniają wygląd obszaru roboczego, ale nie wpływają na piksele eksportowanych zdjęć.",
     "Interpret the preview": "Interpretuj podgląd",
     "Intersect": "Przecięcie",
     "Intersect with selected mask": "Przecięcie z wybraną maską",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Aby opisać, co robiłeś, użyj Pomoc → Zgłoś problem… na Macu albo otwórz zgłoszenie na GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Aby edytować istniejącą obserwację, wybierz ją w Obserwowanych folderach. Każda zapisania obserwacja pojawia się na tej liście. Wybierz Nowy obserwowany folder dla innego folderu albo użyj Usuń obserwację, aby przestać obserwować zaznaczony folder. To nie usuwa jego zdjęć.",
     "To export, choose a Selected preset and Export format, then click Export….": "Aby wyeksportować, wybierz Wybrany preset i Format eksportu, a następnie kliknij Eksportuj….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Aby znaleźć plik oryginalnego zdjęcia, kliknij jego miniaturę prawym przyciskiem myszy i wybierz Pokaż w Finderze, Pokaż w Eksploratorze plików lub Pokaż w Menedżerze plików. Na Macu możesz też kliknąć zdjęcie w podglądzie prawym przyciskiem myszy albo wybrać Zdjęcie → Pokaż w Finderze (Command+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Aby importować, kliknij Importuj… i wybierz pliki presetów. Aplikacja na Macu obsługuje też wybór całego folderu presetów.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Aby ocenić edycję względem oryginału, użyj porównania przed/po w Szczegóły; Przegląd służy do wyboru spośród różnych kadrów.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Aby ustawić domyślne RAW dla konkretnego aparatu, otwórz zdjęcie RAW i dostosuj jego ustawienia RAW.",

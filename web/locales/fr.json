@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "fr",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Inspectez les photos rejetées. Vérifiez les réglages de fichiers appariés et développez les piles si vous vous attendez à inclure leurs autres membres.",
     "Interface": "Interface",
     "Interface and behavior": "Interface et comportement",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Les contrôles de l’interface définissent l’arrière-plan du visualiseur, l’échelle de police, Lights Out, l’overlay d’informations de la loupe et les guides de recadrage. Ces préférences modifient l’apparence de l’espace de travail sans modifier les pixels exportés.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Interface contrôle l’arrière-plan de la visionneuse, la taille de police du texte dans toute l’application, Lights Out, la superposition d’informations de la loupe et les repères de recadrage. Ces préférences modifient l’apparence de l’espace de travail sans changer les pixels exportés.",
     "Interpret the preview": "Interpréter l’aperçu",
     "Intersect": "Intersection",
     "Intersect with selected mask": "Intersection avec le masque sélectionné",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Pour décrire ce que vous faisiez, utilisez Aide → Signaler un problème… sur un Mac, ou ouvrez un ticket sur GitHub.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Pour modifier une surveillance existante, choisissez-la dans Dossiers surveillés. Chaque surveillance enregistrée apparaît dans cette liste. Choisissez Nouveau dossier surveillé pour un autre dossier, ou utilisez Supprimer la montre pour arrêter de surveiller le dossier sélectionné. Cela ne supprime pas ses photos.",
     "To export, choose a Selected preset and Export format, then click Export….": "Pour exporter, choisissez un préréglage sélectionné et un format d’exportation, puis cliquez sur Exporter….",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Pour rechercher le fichier original d’une photo, faites un clic droit sur sa vignette, puis choisissez Afficher dans le Finder, Afficher dans l’Explorateur de fichiers ou Afficher dans le Gestionnaire de fichiers. Sur Mac, vous pouvez aussi faire un clic droit sur la photo dans la visionneuse ou choisir Photo → Afficher dans le Finder (Commande+R).",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "Pour importer, cliquez sur Importer… et choisissez les fichiers de préréglages. L’application Mac prend aussi en charge le choix d’un dossier de préréglages complet.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Pour juger une retouche par rapport à son original, utilisez comparer avant/après dans Détails ; Vue d’ensemble sert à choisir entre différents cadres.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Pour définir des valeurs par défaut RAW spécifiques à l’appareil photo, ouvrez une photo RAW et ajustez ses réglages RAW.",

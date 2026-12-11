@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "ja",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "却下された写真を確認します。ペアファイル設定を確認し、含めたい他のメンバーがある場合はスタックを展開します。",
     "Interface": "インターフェース",
     "Interface and behavior": "インターフェースと動作",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "インターフェースでは、ビューア背景、フォントの拡大率、Lights Out、ルーペ情報オーバーレイ、トリミングガイドを制御できます。これらの設定は、書き出し画像のピクセルを変えずにワークスペースの外観を変更します。",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "インターフェースでは、ビューアーの背景、アプリ全体のテキストのフォントサイズ、ライトアウト、ルーペ情報のオーバーレイ、トリミングガイドを設定できます。これらの環境設定はワークスペースの表示を変えますが、書き出されるピクセルには影響しません。",
     "Interpret the preview": "プレビューを解釈",
     "Intersect": "交差",
     "Intersect with selected mask": "選択したマスクと交差",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "何をしていたかを説明するには、Mac では ヘルプ → 問題を報告… を使用するか、GitHub で issue を開いてください。",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "既存のウォッチを編集するには、監視中のフォルダーで選択します。保存されたウォッチはすべてこの一覧に表示されます。別のフォルダーを追加するには新しい監視フォルダーを選択するか、選択したフォルダーの監視を停止するにはウォッチを削除を使用します。これによって写真は削除されません。",
     "To export, choose a Selected preset and Export format, then click Export….": "書き出すには、選択済みプリセットと書き出し形式を選び、次に書き出し…をクリックしてください。",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "写真1枚のオリジナルファイルを検索するには、サムネイルを右クリックして「Finder で表示」、「ファイルエクスプローラーで表示」、または「ファイルマネージャーで表示」を選択します。Macでは、ビューアー内の写真を右クリックするか、「写真」→「Finder で表示」（Command+R）を選択する方法もあります。",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "読み込むには、Import… をクリックしてプリセットファイルを選びます。Mac 版アプリでは、プリセットフォルダー全体の選択もサポートしています。",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "編集をオリジナルと比較して判断するには、Detail の before/after Compare を使います。Survey は異なるフレームから選ぶためのものです。",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "カメラ固有の RAW 既定を設定するには、RAW 写真を開いて RAW 設定を調整します。",

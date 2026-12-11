@@ -432,6 +432,7 @@
           "title": "Aksi folder",
           "paragraphs": [
             "Menu ••• sebuah folder mencakup Tampilkan di Finder di Mac, Tampilkan di File Explorer di Windows, atau Tampilkan di Manajer Berkas di Linux. Untuk folder saat ini, Sinkronkan Folder menyegarkan tampilan. Folder ••• → Pindai ulang folder memindai sumber katalog.",
+            "Untuk menemukan berkas asli sebuah foto, klik kanan thumbnail-nya lalu pilih Tampilkan di Finder, Tampilkan di Penjelajah Berkas, atau Tampilkan di Manajer Berkas. Di Mac, Anda juga dapat mengeklik kanan foto di penampil atau memilih Foto → Tampilkan di Finder (Command+R).",
             "Remove from LightTable menghapus root yang ditambahkan dari daftar sumber aplikasi; itu tidak memindahkan file asli ke Trash. Tindakan ini tersedia ketika lebih dari satu sumber tersedia."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Antarmuka dan perilaku",
           "paragraphs": [
             "Sebagian besar perubahan pengaturan disimpan secara otomatis. Bahasa menggunakan Terapkan bahasa dan memuat ulang jendela setelah perubahan disimpan. Umum juga mengontrol Otomatis maju setelah memilih, menolak, atau memberi rating, notifikasi penyelesaian, pemeriksaan pembaruan, dan apakah build rilis mengirim laporan crash.",
-            "Kontrol antarmuka mengatur latar belakang penampil, skala font, Lights Out, overlay info loupe, dan panduan pangkas. Preferensi ini mengubah tampilan ruang kerja tanpa mengubah piksel yang diekspor.",
+            "Antarmuka mengatur latar belakang penampil, skala font untuk teks di seluruh aplikasi, Lights Out, lapisan informasi kaca pembesar, dan panduan pangkas. Preferensi ini mengubah tampilan ruang kerja tanpa mengubah piksel yang diekspor.",
             "Zoom halus di Pengaturan → Antarmuka mengaktifkan atau menonaktifkan animasi untuk Pas, 1:1, tombol zoom, dan pintasan. Pilihan Anda mengesampingkan Kurangi Gerakan; sebelum Anda memilih, LightTable mengikuti pengaturan sistem. Menggulir, mencubit, dan menyeret merespons secara langsung.",
             "File & Metadata mengontrol suntingan LightTable portabel di samping asli, penulisan XMP otomatis, pemasangan pasangan RAW/JPEG, dan entri kata kunci. Suntingan portabel lengkap menggunakan .lighttable-state.json; XMP membawa suntingan dan metadata yang kompatibel. Sinkronisasi XMP mempertahankan bidang yang tidak terkait dan melaporkan perubahan eksternal yang bertentangan; baca metadata Exchange melalui sidecar XMP untuk alur kerja yang didukung. Suntingan LightTable portabel menyertakan salinan virtual. Membuka kembali folder mempertahankan suntingan yang sudah tersimpan di katalog Anda."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "id",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

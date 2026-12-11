@@ -432,6 +432,7 @@
           "title": "Klasör eylemleri",
           "paragraphs": [
             "Bir klasörün ••• menüsünde Mac'te Finder'da Göster, Windows'ta Dosya Gezgini'nde Göster veya Linux'ta Dosya Yöneticisi'nde Göster seçenekleri bulunur. Geçerli klasör için Klasörü Eşitle görünümü yeniler. Klasörler ••• → Klasörleri yeniden tara, katalog kaynaklarını tarar.",
+            "Bir fotoğrafın orijinal dosyasını bulmak için küçük resmine sağ tıklayın ve Finder'da Göster, Dosya Gezgini'nde Göster veya Dosya Yöneticisi'nde Göster'i seçin. Mac'te görüntüleyicideki fotoğrafa da sağ tıklayabilir veya Fotoğraf → Finder'da Göster'i (Komut+R) seçebilirsiniz.",
             "Remove from LightTable, eklenmiş bir kök klasörü uygulamanın kaynak listesinden kaldırır; özgün dosyaları Çöp Kutusu’na taşımaz. Bu eylem, birden fazla kaynak mevcut olduğunda sunulur."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Arayüz ve davranış",
           "paragraphs": [
             "Çoğu ayar değişikliği otomatik olarak kaydedilir. Dil, değişiklikleri kaydettikten sonra Apply language kullanır ve pencereyi yeniden yükler. Genel ayrıca, seçim, reddetme veya derecelendirmeden sonra Otomatik ilerle, tamamlanma bildirimleri, güncelleme denetimleri ve yayımlanan sürümlerin çökme raporları gönderip göndermeyeceğini denetler.",
-            "Arayüz, görüntüleyici arka planını, yazı tipi ölçeğini, Lights Out'u, büyüteç bilgi katmanını ve kırpma kılavuzlarını denetler. Bu tercihler, dışa aktarılan pikselleri değiştirmeden çalışma alanının görünümünü değiştirir.",
+            "Arayüz; görüntüleyicinin arka planını, uygulama genelindeki metinlerin yazı tipi ölçeğini, Işıkları Kapat'ı, büyüteç bilgi bindirmesini ve kırpma kılavuzlarını denetler. Bu tercihler, dışa aktarılan pikselleri değiştirmeden çalışma alanının görünümünü değiştirir.",
             "Ayarlar → Arayüz bölümündeki Yumuşak yakınlaştırma, Sığdır, 1:1, yakınlaştırma düğmeleri ve kısayollar için animasyonu açar veya kapatır. Seçiminiz Hareketi Azalt ayarına göre önceliklidir; seçim yapana kadar LightTable sistem ayarını izler. Kaydırma, kıstırma ve sürükleme doğrudan tepki verir.",
             "Dosyalar ve Üstveri, orijinallerin yanındaki taşınabilir LightTable düzenlemelerini, otomatik XMP yazmayı, RAW/JPEG eşleştirmeyi ve anahtar kelime girişini yönetir. Tam taşınabilir düzenlemeler .lighttable-state.json kullanır; XMP uyumlu düzenlemeleri ve üstveriyi taşır. XMP eşitleme, ilgisiz alanları korur ve çakışan harici değişiklikleri bildirir; desteklenen iş akışı için Exchange üstverisini XMP yardımcı dosyaları üzerinden okuyun. Taşınabilir LightTable düzenlemeleri sanal kopyaları da içerir. Bir klasörü yeniden açtığınızda kataloğunuzda önceden kaydedilmiş düzenlemeler korunur."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "tr",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

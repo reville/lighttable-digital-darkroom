@@ -432,6 +432,7 @@
           "title": "Tác vụ thư mục",
           "paragraphs": [
             "Menu ••• của một thư mục gồm Hiển thị trong Finder trên Mac, Hiển thị trong Trình khám phá tệp trên Windows, hoặc Hiển thị trong Trình quản lý tệp trên Linux. Với thư mục hiện tại, Đồng bộ hóa thư mục làm mới chế độ xem. Thư mục ••• → Quét lại thư mục quét các nguồn của danh mục.",
+            "Để tìm tệp gốc của một ảnh, hãy nhấp chuột phải vào hình thu nhỏ của ảnh rồi chọn Hiển thị trong Finder, Hiển thị trong Trình khám phá tệp hoặc Hiển thị trong Trình quản lý tệp. Trên máy Mac, bạn cũng có thể nhấp chuột phải vào ảnh trong trình xem hoặc chọn Ảnh → Hiển thị trong Finder (Command+R).",
             "Xóa khỏi LightTable sẽ gỡ một thư mục gốc đã thêm khỏi danh sách nguồn của ứng dụng; nó không di chuyển các tệp gốc vào Thùng rác. Hành động này được cung cấp khi có nhiều hơn một nguồn."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Giao diện và hành vi",
           "paragraphs": [
             "Hầu hết các thay đổi cài đặt sẽ được lưu tự động. Mục Ngôn ngữ dùng Áp dụng ngôn ngữ và tải lại cửa sổ sau khi lưu các chỉnh sửa. Mục Chung cũng điều khiển Tự động chuyển ảnh sau khi chọn, từ chối hoặc xếp hạng, thông báo hoàn tất, kiểm tra cập nhật, và việc các bản phát hành có gửi báo cáo crash hay không.",
-            "Các điều khiển giao diện gồm nền trình xem, thang phông chữ, Lights Out, lớp phủ thông tin loupe và hướng dẫn cắt xén. Các tùy chọn này thay đổi giao diện không gian làm việc mà không làm thay đổi pixel đã xuất.",
+            "Giao diện điều khiển màu nền của trình xem, tỷ lệ phông chữ cho văn bản trong toàn bộ ứng dụng, Tắt đèn, lớp phủ thông tin kính lúp và đường căn chỉnh cắt xén. Các tùy chọn này thay đổi giao diện không gian làm việc mà không làm thay đổi điểm ảnh khi xuất.",
             "Thu phóng mượt trong Cài đặt → Giao diện bật hoặc tắt hiệu ứng chuyển động cho Vừa khung, 1:1, các nút thu phóng và phím tắt. Lựa chọn của bạn được ưu tiên hơn Giảm chuyển động; trước khi bạn chọn, LightTable dùng cài đặt hệ thống. Cuộn, chụm ngón tay và kéo phản hồi trực tiếp.",
             "Tệp & siêu dữ liệu điều khiển các chỉnh sửa LightTable di động bên cạnh ảnh gốc, ghi XMP tự động, ghép cặp RAW/JPEG và nhập từ khóa. Các chỉnh sửa di động đầy đủ dùng .lighttable-state.json; XMP mang các chỉnh sửa và siêu dữ liệu tương thích. Đồng bộ XMP giữ nguyên các trường không liên quan và báo các thay đổi bên ngoài bị xung đột; đọc siêu dữ liệu Exchange qua các sidecar XMP cho quy trình làm việc được hỗ trợ. Các chỉnh sửa LightTable di động bao gồm cả bản sao ảo. Khi mở lại thư mục, các chỉnh sửa đã lưu trong danh mục vẫn được giữ nguyên."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "vi",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }

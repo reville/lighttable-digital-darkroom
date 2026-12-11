@@ -1,9 +1,9 @@
 {
   "version": 1,
   "locale": "tr",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0",
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865",
   "generation": {
-    "model": "gemini-3.8-flash",
+    "model": "gpt-6-luna",
     "reviewStatus": "machine-translated"
   },
   "messages": {
@@ -1689,7 +1689,7 @@
     "Inspect the rejected photos. Check paired-file settings and expand any stacks if you expect to include their other members.": "Reddedilmiş fotoğrafları inceleyin. Diğer üyelerini de dahil etmeyi bekliyorsanız, eşleştirilmiş dosya ayarlarını kontrol edin ve herhangi bir yığını genişletin.",
     "Interface": "Arayüz",
     "Interface and behavior": "Arayüz ve davranış",
-    "Interface controls the viewer background, font scale, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Arayüz, görüntüleyici arka planını, yazı tipi ölçeğini, Lights Out'u, büyüteç bilgi katmanını ve kırpma kılavuzlarını denetler. Bu tercihler, dışa aktarılan pikselleri değiştirmeden çalışma alanının görünümünü değiştirir.",
+    "Interface controls the viewer background, font scale for text throughout the app, Lights Out, loupe information overlay, and crop guides. These preferences change the workspace appearance without changing exported pixels.": "Arayüz; görüntüleyicinin arka planını, uygulama genelindeki metinlerin yazı tipi ölçeğini, Işıkları Kapat'ı, büyüteç bilgi bindirmesini ve kırpma kılavuzlarını denetler. Bu tercihler, dışa aktarılan pikselleri değiştirmeden çalışma alanının görünümünü değiştirir.",
     "Interpret the preview": "Önizlemeyi yorumla",
     "Intersect": "Kesiştir",
     "Intersect with selected mask": "Seçili maskeyle kesiştir",
@@ -3327,6 +3327,7 @@
     "To describe what you were doing, use Help → Report a Problem… on a Mac, or open an issue on GitHub.": "Ne yaptığınızı açıklamak için, Mac’te Yardım → Bir Sorun Bildir… seçeneğini kullanın ya da GitHub’da bir sorun açın.",
     "To edit an existing watch, choose it in Watched folders. Every saved watch appears in this list. Choose New watched folder for another folder, or use Delete watch to stop watching the selected folder. This does not delete its photos.": "Var olan bir izlemi düzenlemek için onu İzlenen klasörler içinde seçin. Kaydedilmiş her izlem bu listede görünür. Başka bir klasör için Yeni izlenen klasör seçin veya seçili klasörü izlemeyi durdurmak için İzlemeyi sil’i kullanın. Bu işlem fotoğraflarını silmez.",
     "To export, choose a Selected preset and Export format, then click Export….": "Dışa aktarmak için bir Seçili hazır ayar ve Dışa aktarma biçimi seçin, sonra Dışa Aktar….'e tıklayın.",
+    "To find one photo’s original file, right-click its thumbnail and choose Show in Finder, Show in File Explorer, or Show in File Manager. On Mac, you can also right-click the photo in the viewer or choose Photo → Show in Finder (Command+R).": "Bir fotoğrafın orijinal dosyasını bulmak için küçük resmine sağ tıklayın ve Finder'da Göster, Dosya Gezgini'nde Göster veya Dosya Yöneticisi'nde Göster'i seçin. Mac'te görüntüleyicideki fotoğrafa da sağ tıklayabilir veya Fotoğraf → Finder'da Göster'i (Komut+R) seçebilirsiniz.",
     "To import, click Import… and choose the preset files. The Mac app also supports choosing a whole preset folder.": "İçe aktarmak için Import…’a tıklayın ve hazır ayar dosyalarını seçin. Mac uygulaması ayrıca tüm bir hazır ayar klasörü seçmeyi destekler.",
     "To judge an edit against its original, use before/after Compare in Detail; Survey is for choosing among different frames.": "Bir düzenlemeyi özgünüyle değerlendirmek için Ayrıntı'da önce/sonra Karşılaştırma'yı kullanın; İncele, farklı kareler arasında seçim yapmak içindir.",
     "To set camera-specific RAW defaults, open a RAW photo and adjust its RAW settings.": "Kameraya özgü RAW varsayılanlarını ayarlamak için bir RAW fotoğrafı açın ve RAW ayarlarını düzenleyin.",

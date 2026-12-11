@@ -432,6 +432,7 @@
           "title": "Actions sur le dossier",
           "paragraphs": [
             "Le menu ••• d’un dossier inclut Afficher dans le Finder sur Mac, Afficher dans l’Explorateur de fichiers sur Windows, ou Afficher dans le Gestionnaire de fichiers sur Linux. Pour le dossier actuel, Synchroniser le dossier actualise l’affichage. Dossiers ••• → Réanalyser les dossiers analyse les sources du catalogue.",
+            "Pour rechercher le fichier original d’une photo, faites un clic droit sur sa vignette, puis choisissez Afficher dans le Finder, Afficher dans l’Explorateur de fichiers ou Afficher dans le Gestionnaire de fichiers. Sur Mac, vous pouvez aussi faire un clic droit sur la photo dans la visionneuse ou choisir Photo → Afficher dans le Finder (Commande+R).",
             "Supprimer de LightTable supprime une racine ajoutée de la liste des sources de l’application ; cela ne déplace pas les fichiers d’origine vers la corbeille. L’action est proposée lorsqu’il y a plus d’une source disponible."
           ]
         },
@@ -3110,7 +3111,7 @@
           "title": "Interface et comportement",
           "paragraphs": [
             "La plupart des modifications des réglages sont enregistrées automatiquement. Langue utilise Appliquer la langue et recharge la fenêtre après l’enregistrement des modifications. Général contrôle aussi le Passage automatique après le choix, le rejet ou l’attribution d’une note, les notifications d’achèvement, la recherche de mises à jour et le fait que les versions publiées envoient ou non des rapports de plantage.",
-            "Les contrôles de l’interface définissent l’arrière-plan du visualiseur, l’échelle de police, Lights Out, l’overlay d’informations de la loupe et les guides de recadrage. Ces préférences modifient l’apparence de l’espace de travail sans modifier les pixels exportés.",
+            "Interface contrôle l’arrière-plan de la visionneuse, la taille de police du texte dans toute l’application, Lights Out, la superposition d’informations de la loupe et les repères de recadrage. Ces préférences modifient l’apparence de l’espace de travail sans changer les pixels exportés.",
             "Zoom fluide, dans Réglages → Interface, active ou désactive les animations pour Ajuster, 1:1, les boutons de zoom et les raccourcis. Votre choix prévaut sur Réduire les animations ; sans choix explicite, LightTable suit le réglage système. Le défilement, le pincement et le glissement répondent directement.",
             "Fichiers et métadonnées contrôle les modifications portables de LightTable à côté des originaux, l'écriture automatique XMP, l'appariement RAW/JPEG et la saisie de mots-clés. Les modifications portables complètes utilisent .lighttable-state.json ; XMP transporte les modifications et métadonnées compatibles. La synchronisation XMP préserve les champs non liés et signale les modifications externes conflictuelles ; lisez les métadonnées d'échange via des sidecars XMP pour le flux de travail pris en charge. Les modifications portables de LightTable incluent les copies virtuelles. Lorsque vous rouvrez un dossier, les modifications déjà enregistrées dans votre catalogue sont conservées."
           ]
@@ -3607,5 +3608,5 @@
     }
   ],
   "locale": "fr",
-  "sourceDigest": "ad107cfe1c0d01ed5a620523e201c3f779609f65a6aff3b119bbbfbab75b83c0"
+  "sourceDigest": "152cf49e8d3ece139786572d0775c1ca8583cdfa249c3b89e2b4f08f56fde865"
 }
