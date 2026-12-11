@@ -1,5 +1,9 @@
 # LightTable
 
+> **We’re looking for a maintainer to take over LightTable.** If you’re
+> interested in leading the project, please [start a discussion](https://github.com/reville/lighttable-digital-darkroom/discussions)
+> or email [hello@lighttable.app](mailto:hello@lighttable.app).
+
 **Highly performant digital darkroom with realistic film stock effects.**
 
 A free, open-source photo browser and RAW editor with a native macOS app, a
